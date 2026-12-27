@@ -12,7 +12,8 @@ function destroy() {
 }
 
 var composers = [
-    "Gooby" => "Mintz",
-    "Rifts" => "Mintz , Sol",
-    "Dogwatching" => "Sarri"
+    "Spengy" => "Sierra",
+    "Gooby" => "Sarri",
+    "Rifts" => "NoWaySierra , Sarri",
+    "Dogwatching" => "Sierra"
 ];
