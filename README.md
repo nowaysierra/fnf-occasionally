@@ -7,6 +7,8 @@ NoWaySierra: Composer, Coder
 
 Kunsarri: Charter, Composer
 
+Katnado: Coder
+
 Keid: Artist
 
 Rhyzs: Artist
@@ -20,3 +22,5 @@ Ourple: Artist
 Vechett: Smooth Camera System
 
 Playeah: Video Event
+
+twostraws: Shaders
