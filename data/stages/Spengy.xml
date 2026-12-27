@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="Spengy" folder="stages/spengy/" zoom="0.7">
+	<sprite name="bg" sprite="spengy" x="0" y="0" scale="2.3"/>
+	<girlfriend x="250" y="-10" scroll="1"/>
+	<dad x="-150" y="-10"/>
+	<boyfriend x="800" y="-10"/>
+	<sprite name="sprite_4" sprite="peopletest" x="-400" y="400" scale="1.5"/>
+</stage>

@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FFF246",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"normal"
+	],
+	"icon": "bf",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Spengy",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 105
+}
