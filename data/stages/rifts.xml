@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="rifts" folder="stages/rifts/" zoom="0.9">
+	<sprite name="bg" sprite="street" x="0" y="0" scale="1.5"/>
+	<girlfriend x="1000" y="130" scroll="1"/>
+	<dad x="50" y="100"/>
+	<boyfriend x="1500" y="100"/>
+</stage>

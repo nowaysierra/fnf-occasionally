@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#24009A",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"normal"
+	],
+	"icon": "bf",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Dogwatching",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 125
+}

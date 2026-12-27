@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FFFFFF",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"normal"
+	],
+	"icon": "bf",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Gooby",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 163
+}
