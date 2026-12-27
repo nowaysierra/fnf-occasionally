@@ -7,7 +7,10 @@ function postCreate() {
 }
 
 function beatHit(curBeat) {
+    if (Conductor.songPosition < 0)
+        return;
+
     FlxTween.cancelTweensOf(asset);
     asset.y = restY + 100;
-    FlxTween.tween(asset, {y: 425}, 0.7, {ease: FlxEase.quartOut});
+    FlxTween.tween(asset, {y: 400}, 0.7, {ease: FlxEase.quintOut});
 }
