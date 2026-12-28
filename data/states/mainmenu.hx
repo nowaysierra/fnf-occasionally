@@ -11,14 +11,9 @@ import flixel.tweens.FlxEase;
 var menuItems;
 var curSelected = 0;
 static var hasFlashed = false;
+var bgs = [];
 
 function create(){
-    
-    var gbg = new FlxSprite();
-        gbg.loadGraphic(Paths.image("gradient"));
-        gbg.setGraphicSize(1920, 1080);
-        gbg.screenCenter();
-    
     var grid = FlxGridOverlay.create(22, 22, 1280, 720, true, 0xFFA3A3A3, 0xFF292929);
     
     var backdrop = new FlxBackdrop(grid.pixels, FlxAxes.XY);
@@ -53,11 +48,20 @@ function create(){
     var flashw = new FlxSprite();
     flashw.makeGraphic(FlxG.width, FlxG.height, 0xFFFFFFFF);
 
-    add(gbg);
+    var bgNames = ["gradient", "gradient1", "gradient2"];
+
+    for (i in 0...bgNames.length) {
+    var b = new FlxSprite();
+    b.loadGraphic(Paths.image(bgNames[i]));
+    b.setGraphicSize(1920, 1080);
+    b.screenCenter();
+    b.alpha = (i == 0) ? 1 : 0;
+    bgs.push(b);
+    add(b);
+}
     add(backdrop);
     add(bg2);
     add(vignette);
-    add(littlebob);
     add(blackb);
     add(logo);
 
@@ -117,6 +121,10 @@ function changeSelection(change) {
             item.scale.set(0.95, 0.95);
             FlxTween.tween(item.scale, {x: 0.8, y: 0.8}, 0.5, {ease:FlxEase.quartOut});
             item.alpha = 1;
+            for (i in 0...bgs.length) {
+            FlxTween.cancelTweensOf(bgs[i]);
+              FlxTween.tween(bgs[i], {alpha: (i == curSelected) ? 1 : 0}, 0.3, {ease: FlxEase.quadOut});
+}
 
         } else {
             item.animation.play("idle");
