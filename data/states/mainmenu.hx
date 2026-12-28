@@ -1,15 +1,21 @@
 import funkin.options.OptionsMenu;
 import funkin.editors.EditorPicker;
+
 import funkin.menus.ModSwitchMenu;
 import funkin.menus.credits.CreditsMain;
+
 import funkin.menus.FreeplayState;
 import flixel.addons.display.FlxBackdrop;
+
 import flixel.addons.display.FlxGridOverlay;
 import flixel.util.FlxAxes;
+
 import flixel.tweens.FlxEase;
+import flixel.effects.FlxFlicker;
 
 var menuItems;
 var curSelected = 0;
+var leaving = false;
 static var hasFlashed = false;
 var bgs = [];
 
@@ -150,11 +156,17 @@ function update(elapsed) {
     if (FlxG.keys.justPressed.SEVEN)
         openSubState(new EditorPicker());
 
-    if (controls.ACCEPT) {
+    if (controls.ACCEPT && !leaving) {
+        leaving = true;
+        FlxFlicker.flicker(menuItems.members[curSelected], 1, 0.06, false);
+        FlxG.sound.play(Paths.sound("menu/confirm"), 0.7);
+
+     new FlxTimer().start(1, function(t) {
         switch (curSelected) {
             case 0: FlxG.switchState(new FreeplayState());
             case 1: FlxG.switchState(new OptionsMenu());
             case 2: FlxG.switchState(new CreditsMain());
         }
-    }
+    });
+}
 }
