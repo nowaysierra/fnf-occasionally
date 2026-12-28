@@ -36,7 +36,7 @@ function create(){
         blackb.loadGraphic(Paths.image("blackbars"));
 
     var littlebob = new FlxSprite();
-    littlebob.loadGraphic(Paths.image("littlebob"));
+    littlebob.loadGraphic(Paths.image("menuportraits/littlebob"));
     littlebob.setGraphicSize(700, 750);
     littlebob.x = 280;
     littlebob.y = -400;
