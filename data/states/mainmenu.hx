@@ -159,6 +159,12 @@ function update(elapsed) {
     if (controls.ACCEPT && !leaving) {
         leaving = true;
         FlxFlicker.flicker(menuItems.members[curSelected], 1, 0.06, false);
+        for (item in menuItems.members) {
+        if (item.ID != curSelected) {
+        FlxTween.cancelTweensOf(item);
+        FlxTween.tween(item, {alpha: 0}, 0.5, {ease: FlxEase.quadOut});
+    }
+}
         FlxG.sound.play(Paths.sound("menu/confirm"), 0.7);
 
      new FlxTimer().start(1, function(t) {
