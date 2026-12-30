@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#767676",
+	"opponentModeAllowed": false,
+	"icon": "bf",
+	"difficulties": [
+		"normal"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "The Killer",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 166
+}

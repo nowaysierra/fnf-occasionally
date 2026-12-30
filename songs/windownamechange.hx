@@ -12,6 +12,7 @@ function destroy() {
 }
 
 var composers = [
+    "The Kiler" => "Sierra , Sarri",
     "Spengy" => "Sierra",
     "Gooby" => "Sarri",
     "Rifts" => "NoWaySierra , Sarri",
